@@ -106,3 +106,18 @@ flowchart TD
 [Chọn khóa học của bạn](https://production.nhathungdev.site/vi/courses), [tạo tài khoản](https://production.nhathungdev.site/vi/register) và bắt đầu hành trình học tập. Nếu muốn chia sẻ chuyên môn, gửi [yêu cầu trở thành giảng viên](https://production.nhathungdev.site/vi/profile/instructor-application) từ tài khoản của bạn.
 
 Cần hướng dẫn sử dụng hoặc hỗ trợ? Truy cập [Trung tâm trợ giúp](https://production.nhathungdev.site/vi/help-center) hoặc [gửi email cho EDUMY](mailto:quangnhathung2005@gmail.com).
+
+## Phụ lục — Các repository chính
+
+Mã nguồn EDUMY được tổ chức theo ứng dụng và lĩnh vực nghiệp vụ. Các repository dưới đây phối hợp để cung cấp trải nghiệm học tập, giảng dạy và vận hành nền tảng.
+
+| Repository             | Vai trò                                                     | Thành phần chính                                                                                         |
+| ---------------------- | ----------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
+| EWebsite               | Ứng dụng Web dành cho học viên, giảng viên và quản trị viên | React, TypeScript, Vite; khám phá khóa học, học trực tuyến, làm bài thi và quản lý nền tảng              |
+| Emobile                | Ứng dụng học tập trên thiết bị di động                      | Flutter, Dart, Riverpod; truy cập khóa học, học liệu, tiến độ và kết quả học tập                         |
+| AuthenticationModule   | Quản lý danh tính và truy cập                               | ASP.NET Core; đăng ký, đăng nhập, Google OAuth, phiên đăng nhập và hồ sơ tài khoản                       |
+| CourseManagementModule | Quản lý nội dung và hoạt động học tập                       | ASP.NET Core; khóa học, chương, bài học, ghi danh, ngân hàng câu hỏi và bài thi                          |
+| PaymentModule          | Xử lý giao dịch và báo cáo doanh thu                        | ASP.NET Core; đơn hàng, voucher, thanh toán QR, webhook và thống kê doanh thu                            |
+| SystemManagementModule | Cung cấp nghiệp vụ quản trị và các dịch vụ dùng chung       | ASP.NET Core, SignalR; danh mục, phân quyền, chat, thông báo, API trợ giảng và migration dữ liệu         |
+| AIModule               | Cung cấp trợ giảng AI theo khóa học                         | Python, FastAPI; chuẩn bị học liệu, lập chỉ mục vector, truy xuất ngữ cảnh và trả lời có nguồn tham khảo |
+| Infra-cicd             | Quản lý hạ tầng triển khai                                  | Docker Compose, Nginx; cấu hình chạy dịch vụ, định tuyến, sao lưu và phục hồi dữ liệu                    |
