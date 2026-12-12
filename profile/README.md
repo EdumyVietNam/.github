@@ -88,13 +88,13 @@ flowchart TD
     SP[SePay webhook] --> P
 ```
 
-| Thành phần | Công nghệ | Vai trò |
-| --- | --- | --- |
-| Website | React, TypeScript, Vite | Giao diện học tập, giảng dạy và quản trị |
-| Mobile | Flutter, Dart, Riverpod | Ứng dụng học tập trên thiết bị di động |
-| Backend | ASP.NET Core .NET 8, EF Core | API và xử lý nghiệp vụ theo từng module |
-| Dữ liệu | PostgreSQL, pgvector | Dữ liệu nghiệp vụ, học liệu và truy xuất vector |
-| Trợ giảng AI | Python, FastAPI, Ollama, Gemini | Lập chỉ mục, truy xuất nội dung và sinh câu trả lời |
+| Thành phần              | Công nghệ                                            | Vai trò                                               |
+| ----------------------- | ---------------------------------------------------- | ----------------------------------------------------- |
+| Website                 | React, TypeScript, Vite                              | Giao diện học tập, giảng dạy và quản trị              |
+| Mobile                  | Flutter, Dart, Riverpod                              | Ứng dụng học tập trên thiết bị di động                |
+| Backend                 | ASP.NET Core .NET 8, EF Core                         | API và xử lý nghiệp vụ theo từng module               |
+| Dữ liệu                 | PostgreSQL, pgvector                                 | Dữ liệu nghiệp vụ, học liệu và truy xuất vector       |
+| Trợ giảng AI            | Python, FastAPI, Ollama, Gemini                      | Lập chỉ mục, truy xuất nội dung và sinh câu trả lời   |
 | Tương tác và triển khai | SignalR, Docker Compose, Nginx, GitHub Actions, GHCR | Chat, thông báo thời gian thực, đóng gói và phát hành |
 
 **Học liệu trở thành ngữ cảnh cho trợ giảng.** Nội dung mô tả khóa học, chương, bài và bài viết được chuẩn hóa, chia thành các đoạn và lập chỉ mục vector. Khi người học đặt câu hỏi, dịch vụ RAG truy xuất các đoạn liên quan trong khóa học rồi cung cấp ngữ cảnh cho mô hình tạo câu trả lời kèm nguồn tham khảo. Backend nghiệp vụ kiểm tra quyền truy cập trước khi chuyển yêu cầu đến dịch vụ AI.
@@ -106,5 +106,3 @@ flowchart TD
 [Chọn khóa học của bạn](https://production.nhathungdev.site/vi/courses), [tạo tài khoản](https://production.nhathungdev.site/vi/register) và bắt đầu hành trình học tập. Nếu muốn chia sẻ chuyên môn, gửi [yêu cầu trở thành giảng viên](https://production.nhathungdev.site/vi/profile/instructor-application) từ tài khoản của bạn.
 
 Cần hướng dẫn sử dụng hoặc hỗ trợ? Truy cập [Trung tâm trợ giúp](https://production.nhathungdev.site/vi/help-center) hoặc [gửi email cho EDUMY](mailto:quangnhathung2005@gmail.com).
-
-**Tìm hiểu mã nguồn:** [Website](https://github.com/EdumyVietNam/EWebsite) · [Mobile](https://github.com/EdumyVietNam/Emobile) · [Authentication](https://github.com/EdumyVietNam/AuthenticationModule) · [Course Management](https://github.com/EdumyVietNam/CourseManagementModule) · [Payment](https://github.com/EdumyVietNam/PaymentModule) · [System Management](https://github.com/EdumyVietNam/SystemManagementModule) · [AI](https://github.com/EdumyVietNam/AIModule) · [Infrastructure](https://github.com/EdumyVietNam/Infra-cicd)
